@@ -1,4 +1,4 @@
-﻿# XGroup Studio
+# XGroup Studio
 
 **X集团多功能编辑器** — XGroup 系列 mod 的桌面管理/编辑工具，配套 SPT 5.0 服务端模组。
 
@@ -33,6 +33,8 @@
 如果你有能力，可以为开发者提供资助，谢谢。
 
 [爱发电](https://ifdian.net/a/F4r574r)
+
+**官方 QQ 群：1141895271**
 
 ## 说明
 
