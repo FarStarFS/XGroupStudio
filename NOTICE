@@ -1,0 +1,31 @@
+XGroup Studio / XGroup series
+Copyright (c) 2026 FarStar
+
+The original source code, user interface and assets authored by FarStar
+in this repository (the XGroup Studio app, the SPT_XGroup-Studio server mod,
+future XGroup Studio client plugins and website, and project documentation except
+where stated otherwise) are licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
+
+License: https://creativecommons.org/licenses/by-nc-nd/4.0/
+Legal code: see LICENSE in the repository root (and app/LICENSE for the app).
+
+This license does NOT cover:
+- third-party components, including Tauri, React, Vite, lucide-react, BepInEx,
+  the SPT server and other libraries (see THIRD-PARTY-NOTICES files);
+- SPT server assemblies or EFT game/client assemblies (referenced at runtime,
+  not bundled);
+- game items, models, textures, localized text or other assets owned by
+  Battlestate Games;
+- third-party mod code, data, images or other assets that are used under their
+  own licenses and are listed in the relevant THIRD-PARTY-NOTICES file;
+- `docs/research/`, which is internal engineering research (it contains excerpts
+  from decompiled SPT source and notes about third-party mods) and is not
+  licensed for redistribution or publication.
+
+Existing XGroup series mods authored by FarStar are intended to follow
+the same rule for their original parts; third-party parts keep their own licenses.
+Any component found during the license audit to have unresolved third-party
+rights will be documented and excluded until resolved.
+
+This is a project license notice, not legal advice.
