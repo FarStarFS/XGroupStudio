@@ -6,20 +6,20 @@
 
 ## 下载
 
-请到 [Releases](../../releases) 下载最新版本。当前最新为 **XGroup Studio 1.6.24 测试版**（SPT 5.0.1 兼容修复）；1.0.0 正式版与 1.6.23 旧测试版仍保留在 Releases。XGroup-Shop 为 **1.2.0**。
+请到 [Releases](../../releases) 下载最新版本。当前最新为 **XGroup Studio 1.6.25 测试版**；1.0.0 正式版与 1.6.23 / 1.6.24 旧测试版仍保留在 Releases。XGroup-Shop 为 **1.2.0**。
 
-- **XGroup Studio 1.6.24 测试版** — Windows 10/11 x64 安装版、免安装便携版与整合包
+- **XGroup Studio 1.6.25 测试版** — Windows 10/11 x64 安装版、免安装便携版与整合包
 - **SPT_XGroup-Studio 0.6.6** — 配套服务端模组（48982 / 47965 分开）
 - **XGroup-Shop 1.2.0** — 独立商人（含 XGroupMasterKey 1.2.2）；48982 / 47965 分开
 - **其他 XGroup 组件** — InstantSearch 1.0.0、AutoAmmo 1.3.3、ThermalScope（48982 2.3.2 / 47965 1.5.3）、Hyperspace 1.2.1、ContainerWeight **1.0.1**、LiveMonitor 1.0.12（48982 / 47965 分开）
 
 **48982 与 47965 的服务端模组、数据与客户端插件不可混用。** 支持 SPT 5.0.0 的 EFT 1.3.5.1.48982 / 1.2.0.0.47965，以及 SPT 5.0.1（仅 48982）。
 
-## 最新测试版 1.6.24
+## 最新测试版 1.6.25
 
-- **容器内容不计重修复**：XGroupContainerWeight 1.0.1 修正 TotalWeight 补丁目标（ContainerCollection），修复 SPT 5.0.0 / 5.0.1 下补丁不生效的问题。
-- **SPT 5.0.1 兼容性**：已实测（48982）服务端 0.6.6、XGroup-Shop 1.2.0 与客户端插件加载通过。
-- **组件版本**：App 1.6.24（功能同 1.6.23）、服务端 0.6.6、LiveMonitor 1.0.12、ContainerWeight 1.0.1；其他组件版本不变。
+- **配置错误提示更具体**：读取 SPT 配置失败时直接显示具体缺失文件/格式错误原因（`http.json`、`server.crt`、`xgroup-studio.json`），便于排查服务端模组、首次启动与游戏根目录问题。
+- **包含 1.6.24 修复**：ContainerWeight 1.0.1（修复补丁未生效）与 SPT 5.0.1（48982）兼容性。
+- **Fika 提示**：Fika 3.0.0 在 SPT 5.0.1 下开启 VOIP 主持时可能卡加载；将 `BepInEx\config\com.fika.core.cfg` 的 `Allow VOIP` 改为 `false` 后可单人主持（已实测），Fika 新版本发布后建议更新；真实双人联机仍待验证。
 - 本版仍为测试版；Fika 真实双人联机仍待完整验证。
 
 ## 主要功能（1.6.23 起）
