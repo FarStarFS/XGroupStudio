@@ -6,21 +6,28 @@
 
 ## 下载
 
-请到 [Releases](../../releases) 下载最新版本。当前为 **XGroup Studio 1.0.0**；XGroup-Shop 为 **1.2.0**。
+请到 [Releases](../../releases) 下载最新版本。当前最新为 **XGroup Studio 1.6.23 测试版**；1.0.0 正式版仍保留在 Releases。XGroup-Shop 为 **1.2.0**。
 
-- **XGroup Studio 1.0.0** — Windows 10/11 x64 安装版与免安装便携版
-- **SPT_XGroup-Studio 0.1.0** — 配套服务端模组（48982 / 47965 分开）
+- **XGroup Studio 1.6.23 测试版** — Windows 10/11 x64 安装版、免安装便携版与整合包
+- **SPT_XGroup-Studio 0.6.6** — 配套服务端模组（48982 / 47965 分开）
 - **XGroup-Shop 1.2.0** — 独立商人（含 XGroupMasterKey 1.2.2）；48982 / 47965 分开
-- **其他 XGroup 组件** — XGroup InstantSearch、XGroup AutoAmmo、XGroup ThermalScope、XGroup Hyperspace 的当前发布包（按 48982 / 47965 区分）
+- **其他 XGroup 组件** — InstantSearch 1.0.0、AutoAmmo 1.3.3、ThermalScope（48982 2.3.2 / 47965 1.5.3）、Hyperspace 1.2.1、ContainerWeight 1.0.0、LiveMonitor 1.0.12（48982 / 47965 分开）
 
 **48982 与 47965 的服务端模组、数据与客户端插件不可混用。** 不要下载错误版本。
+
+## 最新测试版 1.6.23
+
+- **战局实时监测增强**：XGroupLiveMonitor 1.0.12 采集血量/能量/水分、负重、位置、物品与任务、等级/经验、状态效果以及逐容器背包；App 可回满血量/能量/水分或回满全部（只改当前战局客户端内存，不写存档）。
+- **藏身处升级材料取消带勾**：App「生产与升级」页新增开关，服务端 0.6.6 去掉设施升级材料的 FIR 要求，可关闭恢复；只改升级材料。
+- **模组安装兼容与手动安装**：zip 顶层 LICENSE/NOTICE 等说明文件不再被误拒；模组管理页可打开服务端/客户端模组目录手动安装。
+- 本版仍为测试版；Fika 真实双人联机仍待完整验证。
 
 ## 安装顺序
 
 1. 安装/解压 XGroup Studio App（选择对应游戏版本的 mod 包）。
 2. 把服务端模组解压到 `SPT_Runtime\user\mods\`；启动一次 SPT，生成 `xgroup-studio.json`（token 不要分享）。
 3. 如使用 XGroup-Shop，按包内 README 安装。
-4. 其他客户端组件按各自包内 README 安装。
+4. 其他客户端组件按各自包内 README 安装；LiveMonitor 配合 App「实时监测」页使用。
 
 ## 许可
 
