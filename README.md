@@ -2,13 +2,13 @@
 
 **X集团多功能编辑器与 XGroup 系列模组** — 面向 SPT 5.0 / EFT 48982、47965 的桌面管理工具、服务端模组和 BepInEx 客户端插件。
 
-当前测试版：**2.0.0-test.31**
+当前测试版：**2.0.0-test.32**
 
 ## 下载
 
 - 官网：<https://xgroup-studio.pages.dev/>
 - GitHub Releases：<https://github.com/FarStarFS/XGroupStudio/releases>
-- 当前发布：<https://github.com/FarStarFS/XGroupStudio/releases/tag/v2.0.0-test.31>
+- 当前发布：<https://github.com/FarStarFS/XGroupStudio/releases/tag/v2.0.0-test.32>
 
 ## 组件
 
@@ -21,7 +21,6 @@
 - XGroupInstantSearch
 - XGroup超时空物品支援
 - XGroupFikaHyperspaceSync
-- XGroupArmorSkin
 - XGroupContainerWeight
 - XGroupLiveMonitor
 
@@ -57,3 +56,4 @@
 ## 支持
 
 [爱发电](https://ifdian.net/a/F4r574r)
+
